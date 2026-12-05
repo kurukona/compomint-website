@@ -1,4 +1,4 @@
-<!-- Showcase Section (KuruKona & IKUMAP) -->
+<!-- Showcase Section (KuruKona, IKUMAP & Kurukona Tools) -->
 <template id="section-KurukonaShowcase">
   ##!
     compomint.addI18ns({
@@ -70,6 +70,56 @@
           'ko': 'LINE 간편 연동 & 4개 국어 지원',
           'ja': 'LINE連携・4言語リアルタイム対応',
           'zh': 'LINE登录联动与四语即时切换'
+        },
+
+        // Kurukona Tools i18n
+        'toolsTitle': {
+          'en': 'Kurukona Tools — 100% Local Browser Utility Suite',
+          'ko': 'Kurukona Tools — 100% 브라우저 로컬 무료 웹 도구 모음',
+          'ja': 'Kurukona Tools — 100%ローカル完結・無料Webユーティリティ集',
+          'zh': 'Kurukona Tools — 100% 本地运行的免费在线工具箱'
+        },
+        'toolsSubtitle': {
+          'en': 'Image/Video Editing, String/CSV/JSON/Markdown & Dual N-Back',
+          'ko': '이미지 압축·연결, GPU 동영상 자르기, 데이터 뷰어 & 두뇌 훈련',
+          'ja': '画像圧縮・縦結合・GPU動画カット・データ変換・脳トレ',
+          'zh': '图片压缩拼接·GPU视频裁剪·文本数据工具·脑力训练'
+        },
+        'toolsDesc': {
+          'en': 'Kurukona Tools is a free, privacy-first web utility suite built with Compomint that runs 100% locally in the browser with zero server uploads. It packs an Image Compressor & Resizer, Vertical Image Stitcher, WebCodecs GPU Video Cropper, String/CSV/JSON/Markdown (Mermaid) viewers, and a Dual N-Back brain trainer with multi-tab workspaces, local IndexedDB history, and 4-language support.',
+          'ko': 'Kurukona Tools는 서버 전송 없이 브라우저에서 100% 로컬로 동작하는 Compomint 기반 프라이버시 중심 무료 웹 도구 모음입니다. 이미지 압축·리사이즈, 이미지 세로 연결, WebCodecs GPU 동영상 자르기, 문자열·CSV·JSON·Markdown(Mermaid) 뷰어, Dual N-Back 두뇌 트레이닝까지 멀티탭 워크스페이스와 로컬 이력 저장, 4개 국어 지원으로 가볍고 빠르게 제공합니다.',
+          'ja': 'Kurukona Toolsはサーバー送信なしでブラウザ上で100%ローカル動作するCompomint製の無料ユーティリティ集です。画像圧縮・リサイズ、画像縦結合、WebCodecs GPU動画カット＆クロップ、文字列・CSV・JSON・Markdown（Mermaid対応）ビューア、Dual N-Back脳トレをマルチタブとローカル履歴・4言語対応で軽快に利用できます。',
+          'zh': 'Kurukona Tools 是基于 Compomint 构建的隐私优先免费在线工具箱，100% 在浏览器本地运行，无需上传服务器。内置图片压缩缩放、图片纵向拼接、WebCodecs GPU 视频裁剪、字符串/CSV/JSON/Markdown（支持 Mermaid 图表）工具及 Dual N-Back 记忆训练，支持多标签工作区、本地历史记录与四语切换。'
+        },
+        'visitToolsSite': {
+          'en': 'Visit Kurukona Tools',
+          'ko': 'Kurukona Tools 웹사이트 방문',
+          'ja': 'Kurukona Tools を開く',
+          'zh': '访问 Kurukona Tools'
+        },
+        'toolsApp1': {
+          'en': 'Image Compressor & Vertical Stitcher',
+          'ko': '이미지 압축·리사이즈 & 세로 연결',
+          'ja': '画像圧縮・リサイズ & 縦結合',
+          'zh': '图片压缩缩放与纵向拼接'
+        },
+        'toolsApp2': {
+          'en': 'WebCodecs GPU Video Cropper',
+          'ko': 'WebCodecs GPU 동영상 자르기',
+          'ja': 'WebCodecs GPU 動画カット＆クロップ',
+          'zh': 'WebCodecs GPU 视频裁剪'
+        },
+        'toolsApp3': {
+          'en': 'String, CSV, JSON & Markdown',
+          'ko': '문자열·CSV·JSON·Markdown 뷰어',
+          'ja': '文字列・CSV・JSON・Markdown',
+          'zh': '字符串·CSV·JSON·Markdown 工具'
+        },
+        'toolsApp4': {
+          'en': '100% Local Privacy & Dual N-Back',
+          'ko': '100% 로컬 처리 & Dual N-Back',
+          'ja': '100%ローカル処理 & Dual N-Back',
+          'zh': '100% 本地隐私与 Dual N-Back'
         }
       }
     });
@@ -115,14 +165,14 @@
                 </div>
               </div>
 
-              <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-gray-100 dark:border-gray-700">
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-lg text-xs font-semibold shadow-sm">
-                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
-                  ##=i18n.builtWithBadge##
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
+                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
+                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
+                  <span>##=i18n.builtWithBadge##</span>
                 </span>
-                <a href="https://kurukona.net" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all">
-                  ##=i18n.visitSite##
-                  <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                <a href="https://kurukona.net" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
+                  <span>##=i18n.visitSite##</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </a>
               </div>
             </div>
@@ -162,14 +212,61 @@
                 </div>
               </div>
 
-              <div class="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-gray-100 dark:border-gray-700">
-                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-lg text-xs font-semibold shadow-sm">
-                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
-                  ##=i18n.builtWithBadge##
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
+                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
+                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
+                  <span>##=i18n.builtWithBadge##</span>
                 </span>
-                <a href="https://ikumap.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center px-5 py-2.5 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all">
-                  ##=i18n.visitIkumapSite##
-                  <svg class="w-4 h-4 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                <a href="https://ikumap.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
+                  <span>##=i18n.visitIkumapSite##</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kurukona Tools Showcase Card -->
+        <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:shadow-2xl">
+          <div class="flex flex-col lg:flex-row">
+            <div class="lg:w-2/5 bg-gradient-to-br from-teal-600 via-cyan-700 to-slate-800 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white">
+              <img src="img/kurukona-tools-logo.webp" alt="Kurukona Tools Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl shadow-2xl ring-4 ring-white/20 mb-5 object-cover" />
+              <h3 class="text-2xl sm:text-3xl font-extrabold mb-1 tracking-tight">Kurukona Tools</h3>
+              <p class="text-xs sm:text-sm text-cyan-100/90 font-medium max-w-xs">##=i18n.toolsSubtitle##</p>
+              <div class="mt-5 inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md rounded-full text-xs font-semibold text-white">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Production Active
+              </div>
+            </div>
+
+            <div class="lg:w-3/5 p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <h4 class="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-3">##=i18n.toolsTitle##</h4>
+                <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">##=i18n.toolsDesc##</p>
+
+                <div class="grid grid-cols-2 gap-2 mb-6 text-xs sm:text-sm">
+                  <div class="p-2.5 rounded-xl bg-teal-50/70 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>##=i18n.toolsApp1##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-cyan-50/70 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-500"></span>##=i18n.toolsApp2##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-sky-50/70 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>##=i18n.toolsApp3##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>##=i18n.toolsApp4##
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
+                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-teal-500 to-cyan-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
+                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
+                  <span>##=i18n.builtWithBadge##</span>
+                </span>
+                <a href="https://tools.kurukona.net/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
+                  <span>##=i18n.visitToolsSite##</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </a>
               </div>
             </div>
