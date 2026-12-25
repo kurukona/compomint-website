@@ -97,21 +97,21 @@
       {
         id: 'type1',
         filename: 'compomint-coding-guide_type1.md',
-        path: 'ai-training-data/compomint-coding-guide_type1.md',
+        path: '/ai-training-data/compomint-coding-guide_type1.md',
         size: '22KB',
         icon: '📘'
       },
       {
         id: 'type2',
         filename: 'compomint-coding-guide-type2.md',
-        path: 'ai-training-data/compomint-coding-guide-type2.md',
+        path: '/ai-training-data/compomint-coding-guide-type2.md',
         size: '27KB',
         icon: '📗'
       },
       {
         id: 'type3',
         filename: 'compomint-coding-guide-type3.md',
-        path: 'ai-training-data/compomint-coding-guide-type3.md',
+        path: '/ai-training-data/compomint-coding-guide-type3.md',
         size: '11KB',
         icon: '📙'
       }

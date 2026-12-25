@@ -4,185 +4,531 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
                             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-  <!-- Main page (English) with hreflang alternates -->
   <url>
     <loc>https://compomint.dev/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
-  </url>
-  
-  <!-- English version (explicit) -->
-  <url>
-    <loc>https://compomint.dev/?lang=en</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
-  </url>
-  
-  <!-- Korean version -->
-  <url>
-    <loc>https://compomint.dev/?lang=ko</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
-  </url>
-  
-  <!-- Japanese version -->
-  <url>
-    <loc>https://compomint.dev/?lang=ja</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/?lang=zh"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
-  </url>
-  
-  <!-- Chinese version -->
-  <url>
-    <loc>https://compomint.dev/?lang=zh</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/?lang=ko"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/?lang=ja"/>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/?lang=zh"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
   </url>
 
-  <!-- Main page sections -->
   <url>
-    <loc>https://compomint.dev/#home</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ko/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/#features</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ja/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/features/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/features/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/features/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/#documentation</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ko/features/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/features/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/features/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/#vscode-extension</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ja/features/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/features/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/features/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/features/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/features/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/features/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/features/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/features/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/features/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/docs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/docs/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/docs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/docs/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/docs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/docs/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/docs/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/docs/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/docs/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/docs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/docs/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/vscode-extension/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/vscode-extension/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/#installation</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://compomint.dev/#architecture</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://compomint.dev/#syntax</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://compomint.dev/#examples</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://compomint.dev/#integrations</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://compomint.dev/#ai-training-data</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ko/vscode-extension/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/vscode-extension/"/>
   </url>
 
-  <!-- AI Training Data Downloads -->
   <url>
-    <loc>https://compomint.dev/ai-training-data/compomint-coding-guide_type1.md</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ja/vscode-extension/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/vscode-extension/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/ai-training-data/compomint-coding-guide-type2.md</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/zh/vscode-extension/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/vscode-extension/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/vscode-extension/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/ai-training-data/compomint-coding-guide-type3.md</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- Documentation pages -->
-  <url>
-    <loc>https://compomint.dev/docs.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/installation/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/installation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/installation/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/examples.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ko/installation/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/installation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/installation/"/>
   </url>
 
   <url>
-    <loc>https://compomint.dev/tutorial.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <loc>https://compomint.dev/ja/installation/</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/installation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/installation/"/>
   </url>
 
+  <url>
+    <loc>https://compomint.dev/zh/installation/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/installation/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/installation/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/installation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/installation/"/>
+  </url>
 
+  <url>
+    <loc>https://compomint.dev/architecture/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/architecture/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/architecture/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/architecture/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/architecture/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/architecture/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/architecture/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/architecture/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/architecture/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/syntax/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/syntax/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/syntax/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/syntax/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/syntax/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/syntax/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/syntax/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/syntax/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/syntax/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/examples/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/examples/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/examples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/examples/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/examples/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/examples/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/examples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/examples/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/examples/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/examples/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/examples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/examples/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/examples/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/examples/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/examples/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/examples/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/examples/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/integrations/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/integrations/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/integrations/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/integrations/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/integrations/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/integrations/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/integrations/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/integrations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/integrations/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ai-training-data/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/ai-training-data/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/ai-training-data/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/ai-training-data/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/ai-training-data/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/ai-training-data/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/ai-training-data/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/ai-training-data/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/ai-training-data/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/tutorial/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/tutorial/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ko/tutorial/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/tutorial/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/ja/tutorial/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/tutorial/"/>
+  </url>
+
+  <url>
+    <loc>https://compomint.dev/zh/tutorial/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://compomint.dev/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/tutorial/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://compomint.dev/tutorial/"/>
+  </url>
 </urlset>

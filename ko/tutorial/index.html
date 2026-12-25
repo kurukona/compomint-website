@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="app.page-title">인터랙티브 튜토리얼 | Compomint</title>
+    <meta name="description" content="첫 번째 템플릿 작성부터 데이터 바인딩, 상태 관리, 동적 UI 구축까지 단계별로 배우는 Compomint 인터랙티브 튜토리얼." data-i18n-content="app.meta-description" />
+
+    <!-- SEO Meta Tags -->
+    <meta name="author" content="Compomint Team" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://compomint.dev/ko/tutorial/" />
+
+    <!-- Alternate language versions (updated per-route at build time) -->
+    <link rel="alternate" hreflang="en" href="https://compomint.dev/tutorial/" />
+    <link rel="alternate" hreflang="ko" href="https://compomint.dev/ko/tutorial/" />
+    <link rel="alternate" hreflang="ja" href="https://compomint.dev/ja/tutorial/" />
+    <link rel="alternate" hreflang="zh" href="https://compomint.dev/zh/tutorial/" />
+    <link rel="alternate" hreflang="x-default" href="https://compomint.dev/tutorial/" />
+
+    <!-- RSS/Atom Feeds -->
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title="Compomint Framework - RSS Feed"
+      href="/feed.xml"
+    />
+    <link
+      rel="alternate"
+      type="application/atom+xml"
+      title="Compomint Framework - Atom Feed"
+      href="/atom.xml"
+    />
+
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon-Dowh-BWe.svg" />
+    <link rel="icon" type="image/png" href="/assets/icon-Dx2WUy-5.png" />
+    <link rel="apple-touch-icon" href="/assets/icon-Dx2WUy-5.png" />
+    <link rel="manifest" href="/assets/manifest-CLa0iLy4.json" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://compomint.dev/ko/tutorial/" />
+    <meta property="og:site_name" content="Compomint Framework" />
+    <meta property="og:title" content="인터랙티브 튜토리얼 | Compomint" data-i18n-content="app.page-title" />
+    <meta property="og:description" content="첫 번째 템플릿 작성부터 데이터 바인딩, 상태 관리, 동적 UI 구축까지 단계별로 배우는 Compomint 인터랙티브 튜토리얼." data-i18n-content="app.meta-description" />
+    <meta
+      property="og:image"
+      content="https://compomint.dev/img/template-preview.png"
+    />
+    <meta
+      property="og:image:secure_url"
+      content="https://compomint.dev/img/template-preview.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Compomint template syntax and code example preview"
+      data-i18n-content="app.og-image-alt"
+    />
+    <!-- Additional OG images -->
+    <meta property="og:image" content="https://compomint.dev/img/icon.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="512" />
+    <meta property="og:image:height" content="512" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <!-- Additional OG metadata -->
+    <meta property="og:updated_time" content="2025-07-18T00:00:00Z" />
+    <meta property="article:author" content="Compomint Team" />
+    <meta property="article:publisher" content="https://compomint.dev" />
+    <meta property="article:section" content="Technology" />
+    <meta property="article:tag" content="JavaScript" />
+    <meta property="article:tag" content="Web Development" />
+    <meta property="article:tag" content="Component Framework" />
+    <meta property="article:tag" content="Frontend" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://compomint.dev/ko/tutorial/" />
+    <meta name="twitter:title" content="인터랙티브 튜토리얼 | Compomint" data-i18n-content="app.page-title" />
+    <meta name="twitter:description" content="첫 번째 템플릿 작성부터 데이터 바인딩, 상태 관리, 동적 UI 구축까지 단계별로 배우는 Compomint 인터랙티브 튜토리얼." data-i18n-content="app.meta-description" />
+    <meta name="twitter:image" content="https://compomint.dev/img/template-preview.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Compomint logo and code example screen"
+      data-i18n-content="app.og-image-alt"
+    />
+
+    <!-- Color Theme -->
+    <meta
+      name="theme-color"
+      content="#4F46E5"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#111827"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <!-- Performance optimizations -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      />
+    </noscript>
+
+    <!-- Preload critical resources -->
+
+    <!-- DNS prefetch for external resources -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+
+    <!-- Tailwind CSS -->
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Compomint",
+        "description": "Lightweight JavaScript template-based component engine for web applications with powerful templating syntax and component-oriented architecture",
+        "url": "https://compomint.dev",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "programmingLanguage": "JavaScript",
+        "author": {
+          "@type": "Organization",
+          "name": "Compomint Team",
+          "url": "https://github.com/kurukona/compomint"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "sameAs": ["https://github.com/kurukona/compomint"],
+        "keywords": [
+          "JavaScript",
+          "component framework",
+          "template engine",
+          "web development",
+          "UI components",
+          "lightweight framework",
+          "frontend development",
+          "SPA",
+          "single page application"
+        ],
+        "featureList": [
+          "Lightweight footprint",
+          "Template-based component system",
+          "Built-in internationalization support",
+          "State management",
+          "Event handling",
+          "Component lifecycle",
+          "Framework integration support"
+        ],
+        "downloadUrl": "https://github.com/kurukona/compomint",
+        "softwareVersion": "1.0.0",
+        "releaseNotes": "Initial stable release with comprehensive templating features",
+        "screenshot": "https://compomint.dev/img/template-preview.png",
+        "softwareHelp": {
+          "@type": "CreativeWork",
+          "url": "https://compomint.dev/ko/docs/"
+        },
+        "codeRepository": "https://github.com/kurukona/compomint",
+        "license": "https://github.com/kurukona/compomint/blob/main/LICENSE"
+      }
+    </script>
+
+    <!-- WebSite Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Compomint",
+        "alternateName": "Compomint Framework",
+        "url": "https://compomint.dev",
+        "description": "Official website for Compomint - a lightweight JavaScript template-based component engine",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Compomint Team"
+        },
+        "inLanguage": ["en", "ko", "ja", "zh"],
+        "sameAs": ["https://github.com/kurukona/compomint"]
+      }
+    </script>
+
+    <!-- TechArticle for Documentation -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Compomint Documentation - Complete Guide to Template-Based Components",
+        "description": "Comprehensive documentation and examples for using Compomint JavaScript component framework",
+        "author": {
+          "@type": "Organization",
+          "name": "Compomint Team"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Compomint Team"
+        },
+        "datePublished": "2024-01-01",
+        "dateModified": "2025-07-18",
+        "url": "https://compomint.dev",
+        "mainEntityOfPage": "https://compomint.dev",
+        "articleSection": "Technology",
+        "keywords": [
+          "JavaScript framework",
+          "component engine",
+          "web development tutorial",
+          "template syntax",
+          "frontend documentation"
+        ],
+        "inLanguage": ["en", "ko", "ja", "zh"],
+        "educationalLevel": "Intermediate",
+        "learningResourceType": "Documentation"
+      }
+    </script>
+
+    <!-- FAQ Schema for Rich Snippets -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Compomint?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compomint is a lightweight JavaScript template-based component engine for web applications. It provides a powerful template system for creating, combining, and reusing UI components efficiently with a small footprint."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Compomint differ from React or Vue?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Compomint is designed as a lightweight alternative with a template-based approach. Unlike React's JSX or Vue's template syntax, Compomint uses string-based templates with JavaScript evaluation, making it easier to integrate with existing projects without a build step."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use Compomint with existing frameworks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Compomint can be integrated with existing frameworks like React, Vue, Angular, and others. It's designed to work alongside your current architecture as a complementary templating solution."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Compomint suitable for production use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Compomint is production-ready with a stable API, comprehensive documentation, and extensive testing. Its lightweight nature makes it ideal for performance-critical applications."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get started with Compomint?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can start by including Compomint via CDN or npm install. Visit our documentation section for installation guides, tutorials, and examples to get you started quickly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Compomint support internationalization?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, Compomint has built-in internationalization (i18n) support with easy-to-use translation functions and multi-language content management."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- HowTo Schema for Installation -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Install and Use Compomint",
+        "description": "Step-by-step guide to install and start using Compomint JavaScript component engine",
+        "image": "https://compomint.dev/img/template-preview.png",
+        "totalTime": "PT10M",
+        "estimatedCost": {
+          "@type": "MonetaryAmount",
+          "currency": "USD",
+          "value": "0"
+        },
+        "supply": [
+          {
+            "@type": "HowToSupply",
+            "name": "Web browser"
+          },
+          {
+            "@type": "HowToSupply",
+            "name": "Text editor"
+          }
+        ],
+        "tool": [
+          {
+            "@type": "HowToTool",
+            "name": "Node.js (optional)"
+          }
+        ],
+        "step": [
+          {
+            "@type": "HowToStep",
+            "name": "Installation",
+            "text": "Include Compomint via CDN or install via npm",
+            "image": "https://compomint.dev/img/icon.png",
+            "url": "https://compomint.dev/ko/installation/"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Create Template",
+            "text": "Define your first template using Compomint syntax",
+            "image": "https://compomint.dev/img/template-preview.png",
+            "url": "https://compomint.dev/ko/examples/"
+          },
+          {
+            "@type": "HowToStep",
+            "name": "Render Component",
+            "text": "Use the template to create and render components",
+            "image": "https://compomint.dev/img/compomint-template-support.png",
+            "url": "https://compomint.dev/ko/docs/"
+          }
+        ]
+      }
+    </script>
+
+
+    <!-- Course Schema for comprehensive learning -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Complete Compomint Framework Course",
+        "description": "Master Compomint JavaScript framework from basics to advanced concepts",
+        "provider": {
+          "@type": "Organization",
+          "name": "Compomint Team",
+          "url": "https://compomint.dev"
+        },
+        "url": "https://compomint.dev",
+        "courseCode": "COMP-101",
+        "educationalLevel": "Beginner to Advanced",
+        "teaches": [
+          "JavaScript component development",
+          "Template syntax",
+          "State management",
+          "Framework integration",
+          "Performance optimization"
+        ],
+        "syllabusSections": [
+          {
+            "@type": "Syllabus",
+            "name": "Getting Started",
+            "description": "Installation and basic setup",
+            "timeRequired": "PT30M"
+          },
+          {
+            "@type": "Syllabus",
+            "name": "Template Syntax",
+            "description": "Learn Compomint template syntax and features",
+            "timeRequired": "PT1H"
+          },
+          {
+            "@type": "Syllabus",
+            "name": "Advanced Features",
+            "description": "State management, events, and integrations",
+            "timeRequired": "PT2H"
+          }
+        ],
+        "totalTime": "PT3H30M",
+        "isAccessibleForFree": true,
+        "inLanguage": ["en", "ko", "ja", "zh"]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-color: #4f46e5;
+        --secondary-color: #6366f1;
+        --accent-color: #818cf8;
+        --text-primary: #1f2937;
+        --text-secondary: #4b5563;
+      }
+
+      .dark {
+        --primary-color: #6366f1;
+        --secondary-color: #818cf8;
+        --accent-color: #a5b4fc;
+        --text-primary: #f9fafb;
+        --text-secondary: #e5e7eb;
+      }
+    </style>
+
+    <!-- Main script -->
+
+    <!-- SEO & i18n initialization -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // Update meta tags when page loads
+        setTimeout(function () {
+          if (typeof window.updateMetaTags === "function") {
+            window.updateMetaTags();
+          }
+        }, 500);
+      });
+    </script>
+
+    <!-- Google tag (gtag.js) - Only loaded if analytics are enabled (GDPR Compliant) -->
+    <script>
+      // Initialize consent mode
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      window.gtag = gtag;
+
+      // Default consent state (denied)
+      gtag("consent", "default", {
+        analytics_storage: "denied",
+        ad_storage: "denied",
+      });
+
+      // Only load gtag if analytics are enabled by user consent
+      if (localStorage.getItem("analyticsEnabled") === "true") {
+        const script = document.createElement("script");
+        script.async = true;
+        script.src = "https://www.googletagmanager.com/gtag/js?id=G-6X8Q36NXSW"; // cspell:ignore NXSW
+        document.head.appendChild(script);
+
+        script.onload = function () {
+          gtag("js", new Date());
+          gtag("config", "G-6X8Q36NXSW");
+          gtag("consent", "update", {
+            analytics_storage: "granted",
+          });
+        };
+      }
+    </script>
+    <script type="module" crossorigin src="/assets/main-PPI5SCfT.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-D_ilqWAs.css">
+    <link rel="stylesheet" crossorigin href="/assets/output-BCXNBXX2.css">
+  </head>
+
+  <body class="bg-gray-50 text-gray-900">
+    <div id="app-container" data-prerendered="true"><div class="page-Tutorial page-content"><div class="min-h-screen bg-gray-50 dark:bg-gray-900 py-8"><div class="container mx-auto px-4"><div class="text-center mb-8"><div class="mb-4"><a href="/ko/" class="inline-flex items-center text-indigo-600 dark:text-indigo-400 hover:text-indigo-800 dark:hover:text-indigo-300 transition-colors"><svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>홈으로 돌아가기</a></div><h1 class="text-4xl font-bold mb-4 text-gray-900 dark:text-gray-100">대화형 Compomint 튜토리얼</h1><p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">실습 예제와 라이브 코드 플레이그라운드로 Compomint를 배워보세요</p></div><div class="bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-gray-800 dark:to-gray-700 rounded-xl p-8"><h2 class="text-2xl font-bold text-center mb-8 text-gray-900 dark:text-gray-100">빠른 참조</h2><div class="grid grid-cols-1 md:grid-cols-2 gap-8"><div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-sm"><h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-4">템플릿 표현식</h3><div class="space-y-3 text-sm"><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">##= ##</code><span class="text-gray-600 dark:text-gray-300">Data interpolation - outputs values</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">##- ##</code><span class="text-gray-600 dark:text-gray-300">HTML escaped output - safe HTML rendering</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">##% ##</code><span class="text-gray-600 dark:text-gray-300">Element insertion - embed components</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">## ##</code><span class="text-gray-600 dark:text-gray-300">JavaScript code blocks - logic and functions</span></div></div></div><div class="bg-white dark:bg-gray-800 rounded-lg p-6 shadow-sm"><h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-4">컴포넌트 메서드</h3><div class="space-y-3 text-sm"><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">component.render(data)</code><span class="text-gray-600 dark:text-gray-300">Re-render with new data</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">component.refresh(data)</code><span class="text-gray-600 dark:text-gray-300">Update with partial data</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">component.remove()</code><span class="text-gray-600 dark:text-gray-300">Remove from DOM</span></div><div class="flex items-start gap-3"><code class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-2 py-1 rounded font-mono text-xs">component.element</code><span class="text-gray-600 dark:text-gray-300">Access DOM element</span></div></div></div></div></div><div class="mt-16 space-y-12"><div class="bg-white dark:bg-gray-800 rounded-xl rounded-br-none shadow-lg overflow-hidden"><div class="p-6 border-b border-gray-200 dark:border-gray-700"><h2 class="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2">1. Getting Started</h2><p class="text-gray-600 dark:text-gray-300 mb-4">Learn the basics of Compomint and create your first component.</p><div class="inline-flex items-center text-sm text-blue-600 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900 px-3 py-1 rounded-full"><svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h1m4 0h1"></path></svg>직접 해보세요!</div></div><div class="p-6 bg-gray-50 dark:bg-gray-700"><div class="resize-y overflow-hidden h-[500px] bg-white dark:bg-gray-800 rounded-lg overflow-hidden"><div class="cmint-Playground h-full mb-1.5  "><div class="brui-Splitter-Layout code" style=""><div class="brui-Splitter-item " style="width: calc(50% - 4px); float: left; "><div class="splitter-title">
+    Run Code
+    </div><div class="cmint-Playground-CodeMirror-Area"><div class="CodeMirror cm-s-default" translate="no"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 34px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 0px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 0px; left: 30px; height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 974.422px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 30px; margin-bottom: 0px; border-right-width: 50px; min-height: 133px; min-width: 974.422px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 4px; top: 0px; height: 20.7969px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Create a simple greeting component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">compomint</span>.<span class="cm-property">addTmpl</span>(<span class="cm-string">'demo-greeting'</span>, <span class="cm-string">'&lt;div class="p-4 bg-blue-100 dark:bg-blue-800 rounded-lg"&gt;Hello, ##=data.name##!&lt;/div&gt;'</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Use the component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">greeting</span> <span class="cm-operator">=</span> <span class="cm-variable">tmpl</span>.<span class="cm-property">demo</span>.<span class="cm-property">greeting</span>({<span class="cm-property">name</span>: <span class="cm-string">'World'</span>});</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">body</span>.<span class="cm-property">appendChild</span>(<span class="cm-variable">greeting</span>.<span class="cm-property">element</span>);</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 133px;"></div><div class="CodeMirror-gutters" style="height: 183px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div></div><div style="" class="brui-Splitter brui-Splitter-horizontal " draggable="true"><span class="brui-SplitterIcon" draggable="true"></span></div><div class="brui-Splitter-item " style="width: calc(50%); float: left; "><div class="splitter-title">
+    Result
+    </div><div class="cmint-Playground-Rendering-Area"></div></div></div><div class="controlArea"><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700"><span class="icon-refresh mr-1"></span>
+    AUTO REFRESH</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500"><span class="icon-repeat mr-1"></span>
+    CODE RESET</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-blue-600 text-white border-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800"><span class="icon-play mr-1"></span>
+    RUN</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500 ml-auto">
+    CONSOLE</button></div><div class="cmint-Playground-Console-Area h-[200px] clear-both flex flex-col bottom-0 left-0 right-0" style="display: none"><div class="logArea overflow-y-auto flex-1 border border-gray-300 rounded-md m-2 p-2 bg-white dark:bg-gray-800 dark:border-gray-600"></div><div class="console-controlArea h-[50px] flex items-center gap-2 px-2 border-t border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"><div class="console-input-container flex-1 mr-2"><input type="text" class="block w-full border border-gray-300 rounded-md shadow-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-200 dark:focus:ring-blue-400 dark:focus:border-blue-400 px-2 py-1 text-sm" value="" placeholder="Enter command..."></div><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700">
+    AUTO SCROLL</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500">
+    CLEAR</button></div></div></div></div></div></div><div class="bg-white dark:bg-gray-800 rounded-xl rounded-br-none shadow-lg overflow-hidden"><div class="p-6 border-b border-gray-200 dark:border-gray-700"><h2 class="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2">2. Basic Usage</h2><p class="text-gray-600 dark:text-gray-300 mb-4">Understand data binding and component rendering.</p><div class="inline-flex items-center text-sm text-blue-600 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900 px-3 py-1 rounded-full"><svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h1m4 0h1"></path></svg>직접 해보세요!</div></div><div class="p-6 bg-gray-50 dark:bg-gray-700"><div class="resize-y overflow-hidden h-[500px] bg-white dark:bg-gray-800 rounded-lg overflow-hidden"><div class="cmint-Playground h-full mb-1.5  "><div class="brui-Splitter-Layout code" style=""><div class="brui-Splitter-item " style="width: calc(50% - 4px); float: left; "><div class="splitter-title">
+    Run Code
+    </div><div class="cmint-Playground-CodeMirror-Area"><div class="CodeMirror cm-s-default" translate="no"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 34px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 0px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 0px; left: 30px; height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 865.156px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 30px; margin-bottom: 0px; border-right-width: 50px; min-height: 341px; min-width: 865.156px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 4px; top: 0px; height: 20.7969px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Template with data binding</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">compomint</span>.<span class="cm-property">addTmpl</span>(<span class="cm-string">'user-card'</span>, <span class="cm-string-2">`</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-string-2">&lt;div class="p-4 border border-gray-300 dark:border-gray-600 rounded-lg shadow-sm bg-white dark:bg-gray-800"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;h3 class="text-lg font-bold text-gray-900 dark:text-gray-100"&gt;##=data.name##&lt;/h3&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;p class="text-gray-600 dark:text-gray-300"&gt;##=data.email##&lt;/p&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;p class="text-sm text-gray-500 dark:text-gray-400"&gt;Age: ##=data.age##&lt;/p&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">7</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-string-2">&lt;/div&gt;`</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">8</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">9</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Create and render component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">10</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">userCard</span> <span class="cm-operator">=</span> <span class="cm-variable">tmpl</span>.<span class="cm-property">user</span>.<span class="cm-property">card</span>({</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">11</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">name</span>: <span class="cm-string">'John Doe'</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">12</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">email</span>: <span class="cm-string">'john@example.com'</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">13</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">age</span>: <span class="cm-number">30</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">14</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">});</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">15</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">16</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">body</span>.<span class="cm-property">appendChild</span>(<span class="cm-variable">userCard</span>.<span class="cm-property">element</span>);</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 341px;"></div><div class="CodeMirror-gutters" style="height: 391px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div></div><div style="" class="brui-Splitter brui-Splitter-horizontal " draggable="true"><span class="brui-SplitterIcon" draggable="true"></span></div><div class="brui-Splitter-item " style="width: calc(50%); float: left; "><div class="splitter-title">
+    Result
+    </div><div class="cmint-Playground-Rendering-Area"></div></div></div><div class="controlArea"><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700"><span class="icon-refresh mr-1"></span>
+    AUTO REFRESH</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500"><span class="icon-repeat mr-1"></span>
+    CODE RESET</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-blue-600 text-white border-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800"><span class="icon-play mr-1"></span>
+    RUN</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500 ml-auto">
+    CONSOLE</button></div><div class="cmint-Playground-Console-Area h-[200px] clear-both flex flex-col bottom-0 left-0 right-0" style="display: none"><div class="logArea overflow-y-auto flex-1 border border-gray-300 rounded-md m-2 p-2 bg-white dark:bg-gray-800 dark:border-gray-600"></div><div class="console-controlArea h-[50px] flex items-center gap-2 px-2 border-t border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"><div class="console-input-container flex-1 mr-2"><input type="text" class="block w-full border border-gray-300 rounded-md shadow-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-200 dark:focus:ring-blue-400 dark:focus:border-blue-400 px-2 py-1 text-sm" value="" placeholder="Enter command..."></div><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700">
+    AUTO SCROLL</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500">
+    CLEAR</button></div></div></div></div></div></div><div class="bg-white dark:bg-gray-800 rounded-xl rounded-br-none shadow-lg overflow-hidden"><div class="p-6 border-b border-gray-200 dark:border-gray-700"><h2 class="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2">3. Template Syntax</h2><p class="text-gray-600 dark:text-gray-300 mb-4">Explore different template expression types.</p><div class="inline-flex items-center text-sm text-blue-600 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900 px-3 py-1 rounded-full"><svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h1m4 0h1"></path></svg>직접 해보세요!</div></div><div class="p-6 bg-gray-50 dark:bg-gray-700"><div class="resize-y overflow-hidden h-[500px] bg-white dark:bg-gray-800 rounded-lg overflow-hidden"><div class="cmint-Playground h-full mb-1.5  "><div class="brui-Splitter-Layout code" style=""><div class="brui-Splitter-item " style="width: calc(50% - 4px); float: left; "><div class="splitter-title">
+    Run Code
+    </div><div class="cmint-Playground-CodeMirror-Area"><div class="CodeMirror cm-s-default" translate="no"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 34px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="display: block; bottom: 0px; width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 611px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 0px; left: 30px; height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 677.922px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 30px; margin-bottom: 0px; border-right-width: 50px; min-height: 611px; min-width: 677.922px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 4px; top: 0px; height: 20.7969px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Template with various syntax types</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">compomint</span>.<span class="cm-property">addTmpl</span>(<span class="cm-string">'syntax-demo'</span>, <span class="cm-string-2">`</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">// JavaScript code block</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">const currentTime = new Date().toLocaleTimeString();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">const items = ['Apple', 'Banana', 'Orange'];</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">7</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">8</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;div class="p-4 space-y-2 bg-gray-50 dark:bg-gray-700 rounded-lg"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">9</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;h3 class="font-bold text-gray-900 dark:text-gray-100"&gt;Template Syntax Demo&lt;/h3&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">10</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;p class="text-gray-700 dark:text-gray-300"&gt;Name: ##=data.name##&lt;/p&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">11</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;p class="text-gray-700 dark:text-gray-300"&gt;HTML: ##-data.html##&lt;/p&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">12</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;p class="text-gray-700 dark:text-gray-300"&gt;Time: ##=currentTime##&lt;/p&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">13</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">##if (data.showList) {##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">14</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;ul class="list-disc pl-6 text-gray-700 dark:text-gray-300"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">15</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">##items.forEach(item =&gt; {##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">16</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-string-2">&lt;li&gt;##=item##&lt;/li&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">17</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">##})##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">18</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;/ul&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">19</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">##}##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">20</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;/div&gt;`</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">21</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">22</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Use the component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">23</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">syntaxDemo</span> <span class="cm-operator">=</span> <span class="cm-variable">tmpl</span>.<span class="cm-property">syntax</span>.<span class="cm-property">demo</span>({</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">24</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">name</span>: <span class="cm-string">'Alice'</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">25</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">html</span>: <span class="cm-string">'&lt;strong&gt;Bold Text&lt;/strong&gt;'</span>,</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">26</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">showList</span>: <span class="cm-atom">true</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">27</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">});</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">28</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">29</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">body</span>.<span class="cm-property">appendChild</span>(<span class="cm-variable">syntaxDemo</span>.<span class="cm-property">element</span>);</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 611px;"></div><div class="CodeMirror-gutters" style="height: 661px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div></div><div style="" class="brui-Splitter brui-Splitter-horizontal " draggable="true"><span class="brui-SplitterIcon" draggable="true"></span></div><div class="brui-Splitter-item " style="width: calc(50%); float: left; "><div class="splitter-title">
+    Result
+    </div><div class="cmint-Playground-Rendering-Area"></div></div></div><div class="controlArea"><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700"><span class="icon-refresh mr-1"></span>
+    AUTO REFRESH</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500"><span class="icon-repeat mr-1"></span>
+    CODE RESET</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-blue-600 text-white border-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800"><span class="icon-play mr-1"></span>
+    RUN</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500 ml-auto">
+    CONSOLE</button></div><div class="cmint-Playground-Console-Area h-[200px] clear-both flex flex-col bottom-0 left-0 right-0" style="display: none"><div class="logArea overflow-y-auto flex-1 border border-gray-300 rounded-md m-2 p-2 bg-white dark:bg-gray-800 dark:border-gray-600"></div><div class="console-controlArea h-[50px] flex items-center gap-2 px-2 border-t border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"><div class="console-input-container flex-1 mr-2"><input type="text" class="block w-full border border-gray-300 rounded-md shadow-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-200 dark:focus:ring-blue-400 dark:focus:border-blue-400 px-2 py-1 text-sm" value="" placeholder="Enter command..."></div><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700">
+    AUTO SCROLL</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500">
+    CLEAR</button></div></div></div></div></div></div><div class="bg-white dark:bg-gray-800 rounded-xl rounded-br-none shadow-lg overflow-hidden"><div class="p-6 border-b border-gray-200 dark:border-gray-700"><h2 class="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2">4. Component Creation</h2><p class="text-gray-600 dark:text-gray-300 mb-4">Learn how to create reusable components with state management.</p><div class="inline-flex items-center text-sm text-blue-600 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900 px-3 py-1 rounded-full"><svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h1m4 0h1"></path></svg>직접 해보세요!</div></div><div class="p-6 bg-gray-50 dark:bg-gray-700"><div class="resize-y overflow-hidden h-[500px] bg-white dark:bg-gray-800 rounded-lg overflow-hidden"><div class="cmint-Playground h-full mb-1.5  "><div class="brui-Splitter-Layout code" style=""><div class="brui-Splitter-item " style="width: calc(50% - 4px); float: left; "><div class="splitter-title">
+    Run Code
+    </div><div class="cmint-Playground-CodeMirror-Area"><div class="CodeMirror cm-s-default" translate="no"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 34px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="display: block; bottom: 0px; width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 778px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 0px; left: 30px; height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 826.141px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 30px; margin-bottom: 0px; border-right-width: 50px; min-height: 778px; min-width: 826.141px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 4px; top: 0px; height: 20.7969px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Counter component with state</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">compomint</span>.<span class="cm-property">addTmpl</span>(<span class="cm-string">'demo-counter'</span>, <span class="cm-string-2">`</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">// Initialize state</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">status.count = status.count || data.initialCount || 0;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">7</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">function increment() {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">8</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">status.count++;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">9</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">component.refresh();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">10</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">11</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">12</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">function decrement() {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">13</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">status.count--;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">14</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">component.refresh();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">15</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">16</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">17</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">function reset() {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">18</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">status.count = 0;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">19</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">component.refresh();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">20</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">21</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">22</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;div class="p-4 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">23</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;h3 class="text-lg font-bold mb-4 text-gray-900 dark:text-gray-100"&gt;Counter: ##=status.count##&lt;/h3&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">24</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;div class="space-x-2"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">25</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;button class="px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg transition-colors"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">26</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string-2">data-co-event="##:{click: increment}##"&gt;+&lt;/button&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">27</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;button class="px-3 py-2 bg-red-500 hover:bg-red-600 text-white rounded-lg transition-colors"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">28</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string-2">data-co-event="##:{click: decrement}##"&gt;-&lt;/button&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">29</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;button class="px-3 py-2 bg-gray-500 hover:bg-gray-600 text-white rounded-lg transition-colors"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">30</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string-2">data-co-event="##:{click: reset}##"&gt;Reset&lt;/button&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">31</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;/div&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">32</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;/div&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">33</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-string-2">`</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">34</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">35</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Create counter component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">36</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">counter</span> <span class="cm-operator">=</span> <span class="cm-variable">tmpl</span>.<span class="cm-property">demo</span>.<span class="cm-property">counter</span>({<span class="cm-property">initialCount</span>: <span class="cm-number">5</span>});</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">37</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">body</span>.<span class="cm-property">appendChild</span>(<span class="cm-variable">counter</span>.<span class="cm-property">element</span>);</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 778px;"></div><div class="CodeMirror-gutters" style="height: 828px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div></div><div style="" class="brui-Splitter brui-Splitter-horizontal " draggable="true"><span class="brui-SplitterIcon" draggable="true"></span></div><div class="brui-Splitter-item " style="width: calc(50%); float: left; "><div class="splitter-title">
+    Result
+    </div><div class="cmint-Playground-Rendering-Area"></div></div></div><div class="controlArea"><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700"><span class="icon-refresh mr-1"></span>
+    AUTO REFRESH</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500"><span class="icon-repeat mr-1"></span>
+    CODE RESET</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-blue-600 text-white border-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800"><span class="icon-play mr-1"></span>
+    RUN</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500 ml-auto">
+    CONSOLE</button></div><div class="cmint-Playground-Console-Area h-[200px] clear-both flex flex-col bottom-0 left-0 right-0" style="display: none"><div class="logArea overflow-y-auto flex-1 border border-gray-300 rounded-md m-2 p-2 bg-white dark:bg-gray-800 dark:border-gray-600"></div><div class="console-controlArea h-[50px] flex items-center gap-2 px-2 border-t border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"><div class="console-input-container flex-1 mr-2"><input type="text" class="block w-full border border-gray-300 rounded-md shadow-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-200 dark:focus:ring-blue-400 dark:focus:border-blue-400 px-2 py-1 text-sm" value="" placeholder="Enter command..."></div><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700">
+    AUTO SCROLL</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500">
+    CLEAR</button></div></div></div></div></div></div><div class="bg-white dark:bg-gray-800 rounded-xl rounded-br-none shadow-lg overflow-hidden"><div class="p-6 border-b border-gray-200 dark:border-gray-700"><h2 class="text-2xl font-semibold text-gray-900 dark:text-gray-100 mb-2">5. Advanced Features</h2><p class="text-gray-600 dark:text-gray-300 mb-4">Explore component composition and lifecycle management.</p><div class="inline-flex items-center text-sm text-blue-600 dark:text-blue-400 font-medium bg-blue-50 dark:bg-blue-900 px-3 py-1 rounded-full"><svg class="w-5 h-5 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h1m4 0h1m-6 4h1m4 0h1"></path></svg>직접 해보세요!</div></div><div class="p-6 bg-gray-50 dark:bg-gray-700"><div class="resize-y overflow-hidden h-[500px] bg-white dark:bg-gray-800 rounded-lg overflow-hidden"><div class="cmint-Playground h-full mb-1.5  "><div class="brui-Splitter-Layout code" style=""><div class="brui-Splitter-item " style="width: calc(50% - 4px); float: left; "><div class="splitter-title">
+    Run Code
+    </div><div class="cmint-Playground-CodeMirror-Area"><div class="CodeMirror cm-s-default" translate="no"><div style="overflow: hidden; position: relative; width: 3px; height: 0px; top: 4px; left: 34px;"><textarea autocorrect="off" autocapitalize="off" spellcheck="false" tabindex="0" style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline: none;"></textarea></div><div class="CodeMirror-vscrollbar" tabindex="-1" cm-not-content="true" style="display: block; bottom: 0px; width: 18px; visibility: hidden;"><div style="min-width: 1px; height: 944px;"></div></div><div class="CodeMirror-hscrollbar" tabindex="-1" cm-not-content="true" style="display: block; right: 0px; left: 30px; height: 18px; visibility: hidden;"><div style="height: 100%; min-height: 1px; width: 1114.8px;"></div></div><div class="CodeMirror-scrollbar-filler" cm-not-content="true"></div><div class="CodeMirror-gutter-filler" cm-not-content="true"></div><div class="CodeMirror-scroll" tabindex="-1"><div class="CodeMirror-sizer" style="margin-left: 30px; margin-bottom: 0px; border-right-width: 50px; min-height: 944px; min-width: 1114.8px; padding-right: 0px; padding-bottom: 0px;"><div style="position: relative; top: 0px;"><div class="CodeMirror-lines" role="presentation"><div role="presentation" style="position: relative; outline: none;"><div class="CodeMirror-measure"><pre class="CodeMirror-line-like"><span>xxxxxxxxxx</span></pre></div><div class="CodeMirror-measure"></div><div style="position: relative; z-index: 1;"></div><div class="CodeMirror-cursors"><div class="CodeMirror-cursor" style="left: 4px; top: 0px; height: 20.7969px;">&nbsp;</div></div><div class="CodeMirror-code" role="presentation" style=""><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">1</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Simple list component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">2</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">compomint</span>.<span class="cm-property">addTmpl</span>(<span class="cm-string">'item-list'</span>, <span class="cm-string-2">`</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">3</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">4</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">status.items = status.items || data.items || [];</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">5</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">6</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">function addItem() {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">7</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">const input = component.element.querySelector('input');</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">8</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">if (input.value.trim()) {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">9</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">status.items.push(input.value.trim());</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">10</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">input.value = \'\';</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">11</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">component.refresh();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">12</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">13</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">14</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">15</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">function removeItem(index) {</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">16</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">status.items.splice(index, 1);</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">17</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">component.refresh();</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">18</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">}</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">19</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">20</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;div class="p-4 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-800 max-w-md"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">21</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;h3 class="text-lg font-bold mb-4 text-gray-900 dark:text-gray-100"&gt;My List&lt;/h3&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">22</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;div class="mb-4 flex gap-2"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">23</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;input type="text" class="flex-1 px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-lg dark:bg-gray-700 dark:text-gray-100"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">24</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">               <span class="cm-string-2">placeholder="Add an item..."&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">25</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">&lt;button class="px-4 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg transition-colors"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">26</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                <span class="cm-string-2">data-co-event="##:{click: addItem}##"&gt;Add&lt;/button&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">27</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;/div&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">28</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;ul class="space-y-2"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">29</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">##status.items.forEach((item, index) =&gt; {##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">30</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">&lt;li class="flex items-center gap-2 p-2 border border-gray-200 dark:border-gray-600 rounded"&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">31</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-string-2">&lt;span class="flex-1 text-gray-700 dark:text-gray-300"&gt;##=item##&lt;/span&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">32</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">            <span class="cm-string-2">&lt;button class="px-2 py-1 bg-red-500 hover:bg-red-600 text-white rounded text-sm"</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">33</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">                    <span class="cm-string-2">data-co-event="##:{click: () =&gt; removeItem(index)}##"&gt;✕&lt;/button&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">34</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">          <span class="cm-string-2">&lt;/li&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">35</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">        <span class="cm-string-2">##})##</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">36</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">      <span class="cm-string-2">&lt;/ul&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">37</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">    <span class="cm-string-2">&lt;/div&gt;</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">38</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-string-2">`</span>);</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">39</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">40</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-comment">// Create list component</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">41</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-keyword">const</span> <span class="cm-def">itemList</span> <span class="cm-operator">=</span> <span class="cm-variable">tmpl</span>.<span class="cm-property">item</span>.<span class="cm-property">list</span>({</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">42</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">  <span class="cm-property">items</span>: [<span class="cm-string">'Learn Compomint'</span>, <span class="cm-string">'Build awesome apps'</span>]</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">43</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;">});</span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">44</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span cm-text="">​</span></span></pre></div><div style="position: relative;"><div class="CodeMirror-gutter-wrapper" aria-hidden="true" style="left: -30px;"><div class="CodeMirror-linenumber CodeMirror-gutter-elt" style="left: 0px; width: 21px;">45</div></div><pre class=" CodeMirror-line " role="presentation"><span role="presentation" style="padding-right: 0.1px;"><span class="cm-variable">document</span>.<span class="cm-property">body</span>.<span class="cm-property">appendChild</span>(<span class="cm-variable">itemList</span>.<span class="cm-property">element</span>);</span></pre></div></div></div></div></div></div><div style="position: absolute; height: 50px; width: 1px; border-bottom: 0px solid transparent; top: 944px;"></div><div class="CodeMirror-gutters" style="height: 994px;"><div class="CodeMirror-gutter CodeMirror-linenumbers" style="width: 29px;"></div></div></div></div></div></div><div style="" class="brui-Splitter brui-Splitter-horizontal " draggable="true"><span class="brui-SplitterIcon" draggable="true"></span></div><div class="brui-Splitter-item " style="width: calc(50%); float: left; "><div class="splitter-title">
+    Result
+    </div><div class="cmint-Playground-Rendering-Area"></div></div></div><div class="controlArea"><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700"><span class="icon-refresh mr-1"></span>
+    AUTO REFRESH</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500"><span class="icon-repeat mr-1"></span>
+    CODE RESET</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-blue-600 text-white border-blue-600 hover:bg-blue-700 dark:bg-blue-700 dark:hover:bg-blue-800"><span class="icon-play mr-1"></span>
+    RUN</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500 ml-auto">
+    CONSOLE</button></div><div class="cmint-Playground-Console-Area h-[200px] clear-both flex flex-col bottom-0 left-0 right-0" style="display: none"><div class="logArea overflow-y-auto flex-1 border border-gray-300 rounded-md m-2 p-2 bg-white dark:bg-gray-800 dark:border-gray-600"></div><div class="console-controlArea h-[50px] flex items-center gap-2 px-2 border-t border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700"><div class="console-input-container flex-1 mr-2"><input type="text" class="block w-full border border-gray-300 rounded-md shadow-sm outline-none transition-all duration-200 focus:ring-2 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:text-gray-200 dark:focus:ring-blue-400 dark:focus:border-blue-400 px-2 py-1 text-sm" value="" placeholder="Enter command..."></div><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-emerald-500 text-white border-emerald-500 hover:bg-emerald-600 dark:bg-emerald-600 dark:hover:bg-emerald-700">
+    AUTO SCROLL</button><button class="inline-flex items-center font-medium rounded border cursor-pointer transition-all duration-200 px-2 py-1 text-xs bg-gray-100 text-gray-700 border-gray-300 hover:bg-gray-200 dark:bg-gray-600 dark:text-gray-200 dark:border-gray-500 dark:hover:bg-gray-500">
+    CLEAR</button></div></div></div></div></div></div></div></div></div></div></div>
+
+    <!-- Service Worker Registration -->
+    <script>
+      // Register service worker for performance improvements
+      /*
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker
+            .register("/sw.js")
+            .then((registration) => {
+              console.log("SW registered: ", registration);
+            })
+            .catch((registrationError) => {
+              console.log("SW registration failed: ", registrationError);
+            });
+        });
+      }
+      */
+
+      // Web Vitals monitoring
+      function sendToAnalytics(metric) {
+        if (localStorage.getItem("analyticsEnabled") === "true") {
+          // Send to Google Analytics 4 (GA4) for Core Web Vitals tracking
+          try {
+            if (typeof gtag === "function") {
+              gtag("event", metric.name, {
+                event_category: "Web Vitals",
+                value: Math.round(
+                  metric.name === "CLS" ? metric.value * 1000 : metric.value
+                ),
+                metric_rating: metric.rating,
+                page_location: window.location.href,
+              });
+            }
+
+            console.log("Web Vitals sent to analytics:", metric);
+          } catch (error) {
+            console.error("Failed to send analytics:", error);
+          }
+        }
+      }
+
+      // Core Web Vitals measurement
+      if (typeof PerformanceObserver !== "undefined") {
+        // Largest Contentful Paint
+        new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            sendToAnalytics({
+              name: "LCP",
+              value: entry.startTime,
+              rating:
+                entry.startTime > 4000
+                  ? "poor"
+                  : entry.startTime > 2500
+                  ? "needs-improvement"
+                  : "good",
+            });
+          }
+        }).observe({ entryTypes: ["largest-contentful-paint"] });
+
+        // First Input Delay
+        new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            sendToAnalytics({
+              name: "FID",
+              value: entry.processingStart - entry.startTime,
+              rating:
+                entry.processingStart - entry.startTime > 300
+                  ? "poor"
+                  : entry.processingStart - entry.startTime > 100
+                  ? "needs-improvement"
+                  : "good",
+            });
+          }
+        }).observe({ entryTypes: ["first-input"] });
+
+        // Cumulative Layout Shift
+        let cumulativeLayoutShiftScore = 0;
+        new PerformanceObserver((list) => {
+          for (const entry of list.getEntries()) {
+            if (!entry.hadRecentInput) {
+              cumulativeLayoutShiftScore += entry.value;
+            }
+          }
+          sendToAnalytics({
+            name: "CLS",
+            value: cumulativeLayoutShiftScore,
+            rating:
+              cumulativeLayoutShiftScore > 0.25
+                ? "poor"
+                : cumulativeLayoutShiftScore > 0.1
+                ? "needs-improvement"
+                : "good",
+          });
+        }).observe({ entryTypes: ["layout-shift"] });
+      }
+    </script>
+  </body>
+</html>

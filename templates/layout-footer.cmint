@@ -58,15 +58,18 @@
   ##
   ##
     const cookieConsent = tmpl.ui.CookieConsent({});
+    const currentLang = document.documentElement.lang || 'en';
+    const routeHref = (routeKey) =>
+      window.compomintRouter ? window.compomintRouter.buildRoutePath(routeKey, currentLang) : '/';
     
     // Default footer data if not provided
     const footerData = {
       description: data.description || compomint.i18n.footer?.description("Compomint is a lightweight JavaScript framework for creating web applications with a component-based architecture."),
       links: data.links || [
-        { label: i18n.links.home("Home"), url: "#home" },
-        { label: i18n.links.features("Features"), url: "#features" },
-        { label: i18n.links.examples("Examples"), url: "#examples" },
-        { label: i18n.links.docs("Documentation"), url: "#documentation" },
+        { label: i18n.links.home("Home"), url: routeHref("home") },
+        { label: i18n.links.features("Features"), url: routeHref("features") },
+        { label: i18n.links.examples("Examples"), url: routeHref("examples") },
+        { label: i18n.links.docs("Documentation"), url: routeHref("docs") },
         { label: "GitHub", url: "https://github.com/kurukona/compomint" }
       ],
       email: data.email || "support@kurukona.net",
@@ -82,9 +85,9 @@
         <div>
           <div class="flex items-center space-x-2 mb-6">
             <picture>
-              <source srcset="img/icon-32w.webp 32w, img/icon-64w.webp 64w" type="image/webp">
-              <img src="img/icon-32w.png" 
-                   srcset="img/icon-32w.png 32w, img/icon-64w.png 64w"
+              <source srcset="/img/icon-32w.webp 32w, /img/icon-64w.webp 64w" type="image/webp">
+              <img src="/img/icon-32w.png" 
+                   srcset="/img/icon-32w.png 32w, /img/icon-64w.png 64w"
                    alt="Compomint Logo" 
                    class="w-8 h-8 logo-light"
                    loading="lazy">

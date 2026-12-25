@@ -43,6 +43,10 @@
     });
   ##
   ##
+    const currentLang = document.documentElement.lang || 'en';
+    const routeHref = (routeKey) =>
+      window.compomintRouter ? window.compomintRouter.buildRoutePath(routeKey, currentLang) : '/';
+
     // Mobile menu state
     status.mobileMenuOpen = status.mobileMenuOpen || false;
 
@@ -90,18 +94,19 @@
       }, 100);
     }
 
-    // Add scroll listener
-    window.addEventListener('scroll', handleScroll);
-
-    // Also update on hash change
-    window.addEventListener('hashchange', () => {
-      setTimeout(updateActiveSection, 100);
+    function handleRouteChange() {
+      setTimeout(updateActiveSection, 120);
       closeMobileMenu();
-    });
+    }
+
+    // Add scroll & route listeners
+    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('compomint:routechange', handleRouteChange);
 
     // Clean up on component removal
     component.onRemove = function() {
       window.removeEventListener('scroll', handleScroll);
+      window.removeEventListener('compomint:routechange', handleRouteChange);
     };
 
     // Initial check
@@ -111,17 +116,17 @@
     <div class="container mx-auto px-4 py-3">
       <div class="flex justify-between items-center">
         <!-- Logo -->
-        <div class="flex items-center space-x-2">
+        <a href="##=routeHref('home')##" class="flex items-center space-x-2">
           <picture>
-            <source srcset="img/icon-32w.webp 32w, img/icon-64w.webp 64w" type="image/webp">
-            <img src="img/icon-32w.png"
-                 srcset="img/icon-32w.png 32w, img/icon-64w.png 64w"
+            <source srcset="/img/icon-32w.webp 32w, /img/icon-64w.webp 64w" type="image/webp">
+            <img src="/img/icon-32w.png"
+                 srcset="/img/icon-32w.png 32w, /img/icon-64w.png 64w"
                  alt="Compomint Logo"
                  class="w-8 h-8 logo-primary"
                  loading="eager">
           </picture>
           <span class="text-xl font-bold text-indigo-600 dark:text-indigo-400">Compomint</span>
-        </div>
+        </a>
 
         <!-- Mobile Menu Button -->
         <button
@@ -139,32 +144,32 @@
         <nav class="hidden md:block">
           <ul class="flex items-center space-x-6 text-sm lg:text-base text-gray-600 dark:text-gray-300">
             <li>
-              <a href="#home" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('home')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'home' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.home##
               </a>
             </li>
             <li>
-              <a href="#features" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'features' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('features')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'features' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.features##
               </a>
             </li>
             <li>
-              <a href="#documentation" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'documentation' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('docs')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'documentation' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.documentation##
               </a>
             </li>
             <li>
-              <a href="#vscode-extension" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'vscode-extension' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('vscode-extension')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'vscode-extension' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.vscode##
               </a>
             </li>
             <li>
-              <a href="#examples" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'examples' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('examples')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'examples' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.examples##
               </a>
             </li>
             <li>
-              <a href="#integrations" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'integrations' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
+              <a href="##=routeHref('integrations')##" class="block py-2 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'integrations' ? 'text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
                 ##=i18n.integrations##
               </a>
             </li>
@@ -188,42 +193,42 @@
       <nav class="md:hidden ##=status.mobileMenuOpen ? 'block' : 'hidden'## mt-4 pb-2">
         <ul class="flex flex-col space-y-2 text-gray-600 dark:text-gray-300">
           <li>
-            <a href="#home"
+            <a href="##=routeHref('home')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'home' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.home##
             </a>
           </li>
           <li>
-            <a href="#features"
+            <a href="##=routeHref('features')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'features' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.features##
             </a>
           </li>
           <li>
-            <a href="#documentation"
+            <a href="##=routeHref('docs')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'documentation' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.documentation##
             </a>
           </li>
           <li>
-            <a href="#vscode-extension"
+            <a href="##=routeHref('vscode-extension')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'vscode-extension' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.vscode##
             </a>
           </li>
           <li>
-            <a href="#examples"
+            <a href="##=routeHref('examples')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'examples' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.examples##
             </a>
           </li>
           <li>
-            <a href="#integrations"
+            <a href="##=routeHref('integrations')##"
                data-co-event="##:{click: closeMobileMenu}##"
                class="block py-3 px-4 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-700 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors duration-200 ##=status.activeSection === 'integrations' ? 'bg-indigo-50 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400 font-medium' : ''##">
               ##=i18n.integrations##

@@ -1,11 +1,10 @@
-<!-- Showcase Section (KuruKona, IKUMAP & Kurukona Tools) -->
+<!-- Showcase Section (KuruKona, IKUMAP, ZEVMAP & Kurukona Tools) -->
 <template id="section-KurukonaShowcase">
   ##!
     compomint.addI18ns({
       'section-KurukonaShowcase': {
         'title': { 'en': 'Built with Compomint', 'ko': 'Compomint로 만들어진 서비스', 'ja': 'Compomintで構築されたサービス', 'zh': '使用Compomint构建的服务' },
         'subtitle': { 'en': 'Real-world production services powered by Compomint', 'ko': '실제 글로벌 프로덕션에서 서비스 중인 Compomint 기반 웹 애플리케이션', 'ja': '実際のグローバル本番環境で稼働するCompomintベースのサービス', 'zh': '在实际全球生产环境中运行的Compomint驱动服务' },
-        'builtWithBadge': { 'en': '100% Frontend Powered by Compomint', 'ko': '100% Compomint로 구축된 프론트엔드', 'ja': '100% Compomint製フロントエンド', 'zh': '100% Compomint构建前端' },
 
         // KuruKona i18n
         'appTitle': { 'en': 'KuruKona — All-in-One Event Management Platform', 'ko': 'KuruKona (くるこな) — 올인원 모임·이벤트 관리 플랫폼', 'ja': 'くるこな (KuruKona) — オールインワン・イベント管理プラットフォーム', 'zh': 'KuruKona — 一站式活动与聚会综合管理平台' },
@@ -120,6 +119,56 @@
           'ko': '100% 로컬 처리 & Dual N-Back',
           'ja': '100%ローカル処理 & Dual N-Back',
           'zh': '100% 本地隐私与 Dual N-Back'
+        },
+
+        // ZEVMAP i18n
+        'zevmapTitle': {
+          'en': 'ZEVMAP — Japan EV Charging Map & Compatibility DB',
+          'ko': 'ZEVMAP — 일본 EV 충전소 지도 & 충전기 궁합 DB',
+          'ja': 'ZEVMAP — 日本EV充電マップ・充電器相性DB',
+          'zh': 'ZEVMAP — 日本EV充电地图与充电桩兼容性数据库'
+        },
+        'zevmapSubtitle': {
+          'en': 'Real-Time Charging Map, Output Engine, Efficiency Log & Power Plans',
+          'ko': '실시간 충전소 맵·실출력 엔진·전비 노트·전력 플랜 비교',
+          'ja': 'リアルタイム充電マップ・実出力エンジン・電費ノート・電力プラン比較',
+          'zh': '实时充电地图·实测功率引擎·电耗笔记·电力套餐对比'
+        },
+        'zevmapDesc': {
+          'en': 'ZEVMAP is a comprehensive EV charging portal for drivers in Japan built with Compomint. It combines a real-time charging station map, a physics-based real output engine across 32+ charger models and 13 EVs, personal efficiency logs, and EV electricity plan comparisons with native 4-language support.',
+          'ko': 'ZEVMAP은 일본 EV 오너 및 방일 EV 렌터카 이용자를 위한 Compomint 기반 통합 충전 포털입니다. 실시간 충전소 지도, 8개 제조사 32종+ 급속충전기와 13종 EV 간의 물리 공식 실출력 엔진 및 궁합 DB, 개인 전비 노트, EV 전력 플랜 비교를 4개 국어로 제공합니다.',
+          'ja': 'ZEVMAPは日本のEVオーナーおよび訪日EVレンタカー利用者のためのCompomint製統合充電ポータルです。リアルタイム充電マップ、8メーカー32種以上の急速充電器と13車種の物理公式ベース実出力エンジン＆相性DB、個人の電費ノート、EV電力プラン比較を4言語で提供します。',
+          'zh': 'ZEVMAP 是基于 Compomint 构建的日本 EV 充电综合门户，面向日本 EV 车主与赴日 EV 租车游客。整合实时充电站地图、覆盖 8 家厂商 32+ 款快充桩与 13 款 EV 的物理公式实测功率引擎及兼容性数据库、个人电耗笔记与 EV 电力套餐对比，原生支持四语切换。'
+        },
+        'visitZevmapSite': {
+          'en': 'Visit ZEVMAP Platform',
+          'ko': 'ZEVMAP 웹사이트 방문',
+          'ja': 'ZEVMAP Webサイトを訪問',
+          'zh': '访问 ZEVMAP 平台'
+        },
+        'zevApp1': {
+          'en': 'Real-Time EV Charging Map',
+          'ko': '실시간 EV 충전소 지도',
+          'ja': 'リアルタイム充電ステーションマップ',
+          'zh': '实时 EV 充电站地图'
+        },
+        'zevApp2': {
+          'en': 'Charger Compatibility & Output Engine',
+          'ko': '충전기 궁합 DB & 실출력 엔진',
+          'ja': '充電器相性DB & 実出力エンジン',
+          'zh': '充电桩兼容性与实测功率引擎'
+        },
+        'zevApp3': {
+          'en': 'Efficiency Log & Cost Calculator',
+          'ko': '전비 노트 & 충전비 계산기',
+          'ja': '電費ノート & 充電コスト試算',
+          'zh': '电耗笔记与充电费用计算'
+        },
+        'zevApp4': {
+          'en': 'EV Power Plans & 4 Languages',
+          'ko': 'EV 전력 플랜 비교 & 4개 국어',
+          'ja': 'EV電力プラン比較 & 4言語対応',
+          'zh': 'EV 电力套餐对比与四语支持'
         }
       }
     });
@@ -136,7 +185,7 @@
         <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:shadow-2xl">
           <div class="flex flex-col lg:flex-row">
             <div class="lg:w-2/5 bg-gradient-to-br from-indigo-600 via-indigo-700 to-purple-700 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white">
-              <img src="img/kurukona-logo.webp" alt="KuruKona Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl shadow-2xl ring-4 ring-white/20 mb-5 object-cover" />
+              <img src="/img/kurukona-logo.webp" alt="KuruKona Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl mb-5 object-cover" />
               <h3 class="text-2xl sm:text-3xl font-extrabold mb-1 tracking-tight">KuruKona</h3>
               <p class="text-xs sm:text-sm text-indigo-100/90 font-medium max-w-xs">##=i18n.appSubtitle##</p>
               <div class="mt-5 inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md rounded-full text-xs font-semibold text-white">
@@ -165,11 +214,7 @@
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
-                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
-                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
-                  <span>##=i18n.builtWithBadge##</span>
-                </span>
+              <div class="pt-4 border-t border-gray-100 dark:border-gray-700">
                 <a href="https://kurukona.net" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
                   <span>##=i18n.visitSite##</span>
                   <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
@@ -183,11 +228,11 @@
         <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:shadow-2xl">
           <div class="flex flex-col lg:flex-row">
             <div class="lg:w-2/5 bg-gradient-to-br from-amber-500 via-orange-600 to-rose-600 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white">
-              <img src="img/ikumap-logo.webp" alt="IKUMAP Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl shadow-2xl ring-4 ring-white/20 mb-5 object-cover bg-white" />
+              <img src="/img/ikumap-logo.webp" alt="IKUMAP Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl mb-5 object-cover bg-white" />
               <h3 class="text-2xl sm:text-3xl font-extrabold mb-1 tracking-tight">IKUMAP</h3>
               <p class="text-xs sm:text-sm text-amber-100/90 font-medium max-w-xs">##=i18n.ikumapSubtitle##</p>
               <div class="mt-5 inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md rounded-full text-xs font-semibold text-white">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Production Active
+                <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse"></span> Open Beta
               </div>
             </div>
 
@@ -212,13 +257,52 @@
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
-                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-amber-500 to-orange-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
-                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
-                  <span>##=i18n.builtWithBadge##</span>
-                </span>
+              <div class="pt-4 border-t border-gray-100 dark:border-gray-700">
                 <a href="https://ikumap.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
                   <span>##=i18n.visitIkumapSite##</span>
+                  <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ZEVMAP Showcase Card -->
+        <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:shadow-2xl">
+          <div class="flex flex-col lg:flex-row">
+            <div class="lg:w-2/5 bg-gradient-to-br from-emerald-600 via-teal-700 to-slate-900 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white">
+              <img src="/img/zevmap-logo.webp" alt="ZEVMAP Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl mb-5 object-cover" />
+              <h3 class="text-2xl sm:text-3xl font-extrabold mb-1 tracking-tight">ZEVMAP</h3>
+              <p class="text-xs sm:text-sm text-emerald-100/90 font-medium max-w-xs">##=i18n.zevmapSubtitle##</p>
+              <div class="mt-5 inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md rounded-full text-xs font-semibold text-white">
+                <span class="w-2 h-2 rounded-full bg-sky-300 animate-pulse"></span> Open Beta
+              </div>
+            </div>
+
+            <div class="lg:w-3/5 p-6 sm:p-8 flex flex-col justify-between">
+              <div>
+                <h4 class="text-xl sm:text-2xl font-bold text-gray-900 dark:text-white mb-3">##=i18n.zevmapTitle##</h4>
+                <p class="text-sm sm:text-base text-gray-600 dark:text-gray-300 mb-5 leading-relaxed">##=i18n.zevmapDesc##</p>
+
+                <div class="grid grid-cols-2 gap-2 mb-6 text-xs sm:text-sm">
+                  <div class="p-2.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>##=i18n.zevApp1##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-teal-50/70 dark:bg-teal-900/30 text-teal-700 dark:text-teal-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-teal-500"></span>##=i18n.zevApp2##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-cyan-50/70 dark:bg-cyan-900/30 text-cyan-700 dark:text-cyan-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-cyan-500"></span>##=i18n.zevApp3##
+                  </div>
+                  <div class="p-2.5 rounded-xl bg-sky-50/70 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 font-medium flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-sky-500"></span>##=i18n.zevApp4##
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-gray-100 dark:border-gray-700">
+                <a href="https://zevmap.com" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
+                  <span>##=i18n.visitZevmapSite##</span>
                   <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                 </a>
               </div>
@@ -230,7 +314,7 @@
         <div class="bg-white dark:bg-gray-800 rounded-3xl shadow-xl overflow-hidden border border-gray-100 dark:border-gray-700 transition-all duration-300 hover:shadow-2xl">
           <div class="flex flex-col lg:flex-row">
             <div class="lg:w-2/5 bg-gradient-to-br from-teal-600 via-cyan-700 to-slate-800 p-8 sm:p-10 flex flex-col items-center justify-center text-center text-white">
-              <img src="img/kurukona-tools-logo.webp" alt="Kurukona Tools Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl shadow-2xl ring-4 ring-white/20 mb-5 object-cover" />
+              <img src="/img/kurukona-tools-logo.webp" alt="Kurukona Tools Logo" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl mb-5 object-cover" />
               <h3 class="text-2xl sm:text-3xl font-extrabold mb-1 tracking-tight">Kurukona Tools</h3>
               <p class="text-xs sm:text-sm text-cyan-100/90 font-medium max-w-xs">##=i18n.toolsSubtitle##</p>
               <div class="mt-5 inline-flex items-center gap-1.5 px-3 py-1 bg-white/15 backdrop-blur-md rounded-full text-xs font-semibold text-white">
@@ -259,11 +343,7 @@
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 items-stretch pt-4 border-t border-gray-100 dark:border-gray-700">
-                <span class="w-full inline-flex items-center justify-center gap-2 px-3 py-2.5 bg-gradient-to-r from-teal-500 to-cyan-600 text-white rounded-xl text-xs font-semibold shadow-sm text-center">
-                  <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7L12 12L22 7L12 2M2 17L12 22L22 17V10L12 15L2 10V17Z"/></svg>
-                  <span>##=i18n.builtWithBadge##</span>
-                </span>
+              <div class="pt-4 border-t border-gray-100 dark:border-gray-700">
                 <a href="https://tools.kurukona.net/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white text-sm font-semibold rounded-xl shadow-md hover:shadow-lg transition-all text-center">
                   <span>##=i18n.visitToolsSite##</span>
                   <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
