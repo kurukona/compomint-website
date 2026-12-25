@@ -422,6 +422,21 @@
       }
     </style>
 
+    <!-- Prevent light-to-dark flash on prerendered pages -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("compomint-theme");
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (saved === "dark" || (saved === null && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
     <!-- Main script -->
 
     <!-- SEO & i18n initialization -->
@@ -467,7 +482,7 @@
         };
       }
     </script>
-    <script type="module" crossorigin src="/assets/main-PPI5SCfT.js"></script>
+    <script type="module" crossorigin src="/assets/main-fkcuhk60.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-D_ilqWAs.css">
     <link rel="stylesheet" crossorigin href="/assets/output-BCXNBXX2.css">
   </head>
