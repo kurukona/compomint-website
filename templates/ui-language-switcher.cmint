@@ -105,7 +105,7 @@
       </svg>
     </button>
     
-    <div class="##=status.isOpen ? 'block' : 'hidden'## absolute right-0 mt-2 w-48 bg-white dark:bg-gray-800 rounded-md shadow-lg py-1 z-50 text-gray-800 dark:text-gray-200">
+    <div class="##=status.isOpen ? 'block' : 'hidden'## absolute left-0 md:left-auto md:right-0 mt-2 w-48 bg-white dark:bg-gray-800 rounded-md shadow-lg py-1 z-50 text-gray-800 dark:text-gray-200">
       ##langs.forEach(lang => {##
         <a href="##=getLangHref(lang)##"
           hreflang="##=lang##"
