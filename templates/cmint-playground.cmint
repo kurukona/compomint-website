@@ -125,6 +125,7 @@
     code: code, 
     type: type, 
     template: template, 
+    runOnStart: runOnStart,
     renderingAreaOnload: renderingAreaOnload,
     loadCallback: function(iframe) {
     //setTimeout(function() {
@@ -182,11 +183,7 @@
     ##%consoleArea##
   </div>
   ###
-  if (runOnStart) {
-    setTimeout(() => {
-      renderingArea.refreshCode({template: templateCodeArea ? templateCodeArea.codeMirror.getValue() : null, code: runCodeArea.codeMirror.getValue()});
-    }, 10);
-  }
+  // RenderingArea handles lazy initialization via IntersectionObserver when runOnStart is true
   ##
 </template>
 
@@ -491,22 +488,56 @@
     }
   }
 
+  let hasInitialized = false;
+  let lazyObserver = null;
+  const runOnStart = data.runOnStart !== undefined ? data.runOnStart : true;
+
+  function initIframe() {
+    if (hasInitialized || !renderingIframe) {
+      return;
+    }
+    hasInitialized = true;
+    if (lazyObserver) {
+      lazyObserver.disconnect();
+      lazyObserver = null;
+    }
+    renderingIframe.onload = (event) => {
+      const iframeWindow = event.target.contentWindow;
+      const iframeDocument = iframeWindow.contentDocument || iframeWindow.document;
+      component.iframeWindow = iframeWindow;
+
+      if (renderingAreaOnload) renderingAreaOnload(iframeWindow);
+
+      if (template) {
+        (iframeWindow.compomint || iframeWindow.Compomint.compomint).addTmpls(template);
+      }
+      iframeWindow.rendering();
+      if (loadCallback) loadCallback({contentWindow: iframeWindow, contentDocument: iframeDocument});
+    };
+    renderingIframe.srcdoc = genSrcDoc();
+  }
+
   component.refreshCode = function(newCode) {
+    if (newCode && newCode.code) {
+      code = data.code = newCode.code;
+    }
+    if (newCode && newCode.template) {
+      template = data.template = newCode.template;
+    }
+
+    if (!hasInitialized) {
+      initIframe();
+      return;
+    }
+
     if (!component.iframeWindow) {
       return;
-    };
+    }
 
     clearBody(component.iframeWindow.document);
 
-    if (newCode.code) {
-      code = data.code = newCode.code;
-    };
-    if (newCode.template) {
-      template = data.template = newCode.template;
-    };
-
     //execScript(code);
-    renderingIframe.srcdoc = genSrcDoc()
+    renderingIframe.srcdoc = genSrcDoc();
   };
 
 
@@ -517,26 +548,28 @@
   </div>
 
   ###
-  renderingIframe.onload = (event) => {
-    const iframeWindow = event.target.contentWindow;
-    const iframeDocument = iframeWindow.contentDocument || iframeWindow.document;
-    component.iframeWindow = iframeWindow;
-    
-    if (renderingAreaOnload) renderingAreaOnload(iframeWindow);
-
-    if (template) {
-      (iframeWindow.compomint || iframeWindow.Compomint.compomint).addTmpls(template);
+  if (runOnStart) {
+    if (typeof IntersectionObserver !== 'undefined' && component.element) {
+      lazyObserver = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          initIframe();
+        }
+      }, {
+        rootMargin: '250px 0px',
+        threshold: 0.01
+      });
+      lazyObserver.observe(component.element);
+    } else {
+      initIframe();
     }
-    iframeWindow.rendering();
-    if (loadCallback) loadCallback({contentWindow: iframeWindow, contentDocument: iframeDocument});
   }
-  renderingIframe.srcdoc = genSrcDoc();
 
-
-  setTimeout(function() {
-    // 즉시 로드 완료 콜백 호출
-    //if (loadCallback) loadCallback({contentWindow: window, contentDocument: document});
-  }, 10);
+  component.destroy = function() {
+    if (lazyObserver) {
+      lazyObserver.disconnect();
+      lazyObserver = null;
+    }
+  };
   ##
 </template>
 
